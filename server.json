@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Nero-Engine/nero-work-business-calendar",
+  "title": "Nero Work Business Calendar",
+  "description": "Compliance calendar for any UK business: employer duties, live Companies House dates, trade checks",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Nero-Engine/nero-work-business-calendar-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://nero-work-business-calendar.nerolabs.workers.dev/docs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nero-work-business-calendar.nerolabs.workers.dev/mcp"
+    }
+  ]
+}
