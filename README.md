@@ -1,5 +1,7 @@
 # Nero Work Business Calendar
 
+[![Nero Work Business Calendar MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/nero-work-business-calendar/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/nero-work-business-calendar)
+
 One free compliance calendar for any UK business: 21 business types, the employer, company and premises duties that apply, Companies House filing dates read live, and every due trade check ready to book on Nero Work.
 
 **Endpoint:** `https://nero-work-business-calendar.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
