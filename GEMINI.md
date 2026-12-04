@@ -1,6 +1,6 @@
 # Nero Work Business Calendar
 
-Nero Work Business Calendar
+Compliance calendar for any UK business: employer duties, live Companies House dates, trade checks
 
 This extension connects Gemini CLI to the free Nero Work Business Calendar MCP server at https://nero-work-business-calendar.nerolabs.workers.dev/mcp (no sign-in, no key).
 

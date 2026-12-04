@@ -1,7 +1,7 @@
 {
   "name": "nero-work-business-calendar",
   "version": "1.0.0",
-  "description": "Nero Work Business Calendar",
+  "description": "Compliance calendar for any UK business: employer duties, live Companies House dates, trade checks",
   "mcpServers": {
     "nero-work-business-calendar": {
       "httpUrl": "https://nero-work-business-calendar.nerolabs.workers.dev/mcp",
